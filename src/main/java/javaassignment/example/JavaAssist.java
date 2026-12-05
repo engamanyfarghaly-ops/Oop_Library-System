@@ -6,7 +6,7 @@ public class JavaAssist {            //class name
     public static void main(String[] args) {    //the main method with array of string on non-primitive type.
 
         //the line show the numbers from10 to 1 descending using for loop.
-        System.out.println("Print Numbers Descending");
+       System.out.println("Print Numbers Descending");
         for (int i = 10; i > 0; i--) {
             System.out.println(i);             //this line to print result in separated line
         }
@@ -16,7 +16,7 @@ public class JavaAssist {            //class name
         for (int i = 1; i <= 10; i++) {
             if (i % 2 == 0) {                    /*if condition is a decision-making statement used
              to execute a block of code only when a specified condition is true.*/
-                System.out.println(i + ": Even");
+               System.out.println(i + ": Even");
             } else {
                 System.out.println(i + ": Odd");
             }
@@ -73,7 +73,7 @@ public class JavaAssist {            //class name
                     } break;
                 case 4:
                     System.out.println("print sum of two numbers");
-                    System.out.println("enter the first Number");4
+                    System.out.println("enter the first Number");
                     int number1=scanner.nextInt();
                     System.out.println("enter the second Number");
                     int number2=scanner.nextInt();
@@ -94,6 +94,7 @@ public class JavaAssist {            //class name
         In awhile, the condition is checked first
         In do-while, the condition is checked after executing the loop body */
         scanner.close();           // to close scanner
+        
     }
 }
 
